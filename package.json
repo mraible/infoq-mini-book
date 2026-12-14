@@ -32,7 +32,7 @@
     "@antora/site-generator": "^3.2.3",
     "@release-it/bumper": "8.0.1",
     "browser-sync": "3.0.4",
-    "chokidar": "6.0.0",
+    "chokidar": "6.0.1",
     "concurrently": "10.1.0",
     "nodemon": "3.1.14"
   }
